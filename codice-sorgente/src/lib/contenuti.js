@@ -28,6 +28,18 @@ export function readJSON(name, fallback = null) {
 }
 
 /**
+ * contenuti.json per il sito: i progetti senza foto restano nel Manager
+ * (bozze da completare) ma non vengono pubblicati.
+ */
+export function readContenuti(fallback = { projects: [] }) {
+  const c = readJSON("contenuti.json", fallback);
+  if (c && Array.isArray(c.projects)) {
+    c.projects = c.projects.filter((p) => Array.isArray(p.ordine) && p.ordine.length > 0);
+  }
+  return c;
+}
+
+/**
  * Parsa stringhe.txt — formato `CHIAVE = valore`, righe vuote e `#` ignorate.
  */
 export function readStrings() {

@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Seo from "@/components/Seo";
-import { readJSON, readStrings } from "@/lib/contenuti";
+import { readContenuti, readStrings } from "@/lib/contenuti";
 import { fallbackToOriginal, preview } from "@/lib/images";
 import { useReducedMotion } from "@/lib/useReducedMotion";
 
@@ -12,7 +12,7 @@ import { useReducedMotion } from "@/lib/useReducedMotion";
  */
 export async function getStaticProps() {
   // ISR: pagina pre-generata, servita dalla CDN, rigenerata ogni 60s in background.
-  const contenuti = readJSON("contenuti.json", { projects: [] });
+  const contenuti = readContenuti({ projects: [] });
 
   // Costruisce la lista delle orizzontali usando le dimensioni pre-calcolate.
   const readImages = (section) => {

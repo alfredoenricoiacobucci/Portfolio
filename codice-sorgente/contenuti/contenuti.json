@@ -50,7 +50,20 @@
         }
       },
       "anteprima": "xylella-4.jpg",
-      "esposizioni": [],
+      "esposizioni": [
+        {
+          "nome": "Le Vojage du Chat",
+          "data": "29/03/2026",
+          "luogo": "Casa dell'Immaginario, Borgo Mercatale, Urbino (PU)",
+          "info": "Evento espositivo"
+        },
+        {
+          "nome": "Controsimulazioni",
+          "data": "13/07/2026",
+          "luogo": "Casa dell'Immaginario, Borgo Mercatale, Urbino (PU)",
+          "info": "Evento espositivo con live performance"
+        }
+      ],
       "anteprimaPosizione": {
         "x": 50,
         "y": 31
@@ -159,7 +172,14 @@
         }
       },
       "anteprima": "gemelli-6.jpg",
-      "esposizioni": [],
+      "esposizioni": [
+        {
+          "nome": "Controsimulazioni",
+          "data": "13/07/2026",
+          "luogo": "Casa dell'Immaginario, Borgo Mercatale, Urbino (PU)",
+          "info": "Evento espositivo con live performance"
+        }
+      ],
       "anteprimaPosizione": {
         "x": 55,
         "y": 30
@@ -838,7 +858,14 @@
         }
       },
       "anteprima": "totem-1.jpg",
-      "esposizioni": []
+      "esposizioni": [
+        {
+          "nome": "Controsimulazioni",
+          "data": "13/07/2026",
+          "luogo": "Casa dell'Immaginario, Borgo Mercatale, Urbino (PU)",
+          "info": "Evento espositivo con live performance"
+        }
+      ]
     },
     {
       "section": "art",
@@ -905,6 +932,60 @@
       },
       "anteprima": "benzina-09.jpg",
       "esposizioni": []
+    },
+    {
+      "section": "art",
+      "slug": "stima",
+      "titolo": "Stima\nUrbino (PU) 2026",
+      "descrizione": "",
+      "camera": "",
+      "ottica": "",
+      "luce": "",
+      "banner": "",
+      "esposizioni": [
+        {
+          "nome": "Controsimulazioni",
+          "data": "13/07/2026",
+          "luogo": "Casa dell'Immaginario, Borgo Mercatale, Urbino (PU)",
+          "info": "Live performance con Christina Magnanelli, Nicolò Canalaz, Teresa Priorelli"
+        }
+      ]
+    },
+    {
+      "section": "art",
+      "slug": "perche-ci-lamentiamo-noi",
+      "titolo": "Perché ci lamentiamo noi\nFossombrone (PU) 2025",
+      "descrizione": "",
+      "camera": "",
+      "ottica": "",
+      "luce": "",
+      "banner": "",
+      "esposizioni": [
+        {
+          "nome": "Artopia Festival",
+          "data": "12-14/09/2025",
+          "luogo": "Caffè del Corso, Fossombrone (PU)",
+          "info": "Progetto di ricerca con Lorenzo Albano"
+        }
+      ]
+    },
+    {
+      "section": "art",
+      "slug": "incontro",
+      "titolo": "Incontro\nUrbino (PU) 2025",
+      "descrizione": "",
+      "camera": "",
+      "ottica": "",
+      "luce": "",
+      "banner": "",
+      "esposizioni": [
+        {
+          "nome": "Mostra di Marcello Signorile",
+          "data": "19/06/2025",
+          "luogo": "Palazzo Odasi, Urbino (PU)",
+          "info": "Live performance"
+        }
+      ]
     },
     {
       "section": "pro",

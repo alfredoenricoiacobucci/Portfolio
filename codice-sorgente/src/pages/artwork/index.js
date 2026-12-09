@@ -6,7 +6,7 @@ import Modal from "@/components/Modal";
 import Seo from "@/components/Seo";
 import { useRouter } from "next/router";
 import dynamic from "next/dynamic";
-import { readJSON, readStrings } from "@/lib/contenuti";
+import { readContenuti, readStrings } from "@/lib/contenuti";
 import { fallbackToOriginal, preview } from "@/lib/images";
 import { useReducedMotion } from "@/lib/useReducedMotion";
 import { useTrackPageView, useTrackPhoto, trackContact } from "@/lib/useAnalytics";
@@ -23,7 +23,7 @@ export async function getStaticProps() {
   // Molto più veloce di getServerSideProps (zero attesa server ad ogni navigazione).
 
   // ---- contenuti.json è l'UNICA fonte dati ----
-  const contenuti = readJSON("contenuti.json", { projects: [], aboutArt: {}, aboutPro: {}, aboutShared: {} });
+  const contenuti = readContenuti({ projects: [], aboutArt: {}, aboutPro: {}, aboutShared: {} });
 
   // ---- PROGETTI: tutto da contenuti.json, zero accesso al filesystem immagini ----
   const projects = (contenuti.projects || []).map((data) => {

@@ -2,7 +2,7 @@
 // Sitemap generata dai progetti reali in contenuti.json.
 // I progetti vivono su ?p=<slug>, quindi le URL seguono quello schema.
 
-import { readJSON } from "@/lib/contenuti";
+import { readContenuti } from "@/lib/contenuti";
 import { SITE_URL } from "@/lib/seo";
 
 const slugify = (s) =>
@@ -14,7 +14,7 @@ const slugify = (s) =>
     .replace(/(^-|-$)/g, "");
 
 export async function getServerSideProps({ res }) {
-  const contenuti = readJSON("contenuti.json", { projects: [] });
+  const contenuti = readContenuti({ projects: [] });
   const today = new Date().toISOString().slice(0, 10);
 
   const urls = [
